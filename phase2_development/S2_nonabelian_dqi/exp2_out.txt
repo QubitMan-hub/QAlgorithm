@@ -1,4 +1,0 @@
-n=5 m=8 ell=2: #terms=163, TV(sampler,target)=0.0218 (iid-noise ref 0.0279), E_target f=1.928, E_sampler f=1.923, 9.33 ms/sample
-n=6 m=9 ell=2: #terms=256, TV(sampler,target)=0.1586 (iid-noise ref 0.1634), E_target f=0.080, E_sampler f=0.090, 22.97 ms/sample
-n=6 m=7 ell=3: #terms=127, TV(sampler,target)=0.0834 (iid-noise ref 0.0889), E_target f=2.152, E_sampler f=2.172, 11.76 ms/sample
-n=25 m=30 ell=2: #terms=31931, 74.0 s/sample (pure python, unoptimized)
